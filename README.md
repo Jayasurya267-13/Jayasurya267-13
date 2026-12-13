@@ -127,5 +127,12 @@ The system considers factors such as:
 `Python` `FastAPI` `React` `JavaScript` `QPSO` `OpenStreetMap` `Leaflet`
 
 ---
+## 🚀 Projects
+
+1. **[Conformal_Antenna](https://github.com/Jayasurya267-13/Conformal_Antenna)** — Helmet-mounted conformal antenna (433.5 MHz meandered PIFA) for reliable tactical RF communication in urban CQB environments — ESP32 + LoRa, dual-antenna diversity, CST-simulated and tuned.
+2. **[Current_over_load_detection](https://github.com/Jayasurya267-13/Intelligence-Load-Shedding-System)** —  It ensures essential loads remain operational, preventing electrical overload and improving power reliability.
+3. **[Emergency_shelter](https://github.com/Jayasurya267-13/Build2Gether-Hackathon)** — AI-Driven Emergency Shelter Availability Management System
+   
+---
 
 <div align="center">Keep Building. Keep Learning. Keep Growing!
