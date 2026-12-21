@@ -31,7 +31,7 @@ My goal is to continuously improve my engineering skills by:
 
 🎯 **Career Focus:** VLSI Engineer + IoT / AI / Software Developer
 
-💡 **Interests:** VLSI • Embedded Systems • AI • IoT • RF & Antenna • Software Development • Problem Solving
+💡 **Interests:** VLSI • AI • Software Development • Problem Solving
 
 ---
 
