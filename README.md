@@ -134,5 +134,29 @@ The system considers factors such as:
 3. **[Emergency_shelter](https://github.com/Jayasurya267-13/Build2Gether-Hackathon)** — AI-Driven Emergency Shelter Availability Management System
 
 ---
+## GitHub Activity 📋
+
+<p align="center">
+  <a href="https://github.com/raxwqx">
+    <img width="700" alt="raxwqx's GitHub profile summary: contributions, public repositories and account age" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raxwqx&theme=github_dark" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/raxwqx?tab=repositories">
+    <img width="340" alt="raxwqx's GitHub statistics: stars, commits, pull requests and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=raxwqx&theme=github_dark" />
+  </a>
+  <a href="https://github.com/raxwqx?tab=repositories">
+    <img width="340" alt="raxwqx's most used languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=raxwqx&theme=github_dark" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/raxwqx">
+    <img width="495" alt="raxwqx's current and longest GitHub contribution streak" src="https://streak-stats.demolab.com?user=raxwqx&theme=github-dark&hide_border=true" />
+  </a>
+</p>
+
+---
 
 <div align="center">Keep Building. Keep Learning. Keep Growing!
