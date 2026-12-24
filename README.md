@@ -137,23 +137,23 @@ The system considers factors such as:
 ## GitHub Activity 📋
 
 <p align="center">
-  <a href="https://github.com/raxwqx">
-    <img width="700" alt="raxwqx's GitHub profile summary: contributions, public repositories and account age" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raxwqx&theme=github_dark" />
+  <a href="https://github.com/Jayasurya267-13">
+    <img width="700" alt="Jayasurya267-13's GitHub profile summary: contributions, public repositories and account age" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Jayasurya267-13&theme=github_dark" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/raxwqx?tab=repositories">
-    <img width="340" alt="raxwqx's GitHub statistics: stars, commits, pull requests and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=raxwqx&theme=github_dark" />
+  <a href="https://github.com/Jayasurya267-13?tab=repositories">
+    <img width="340" alt="Jayasurya267-13's GitHub statistics: stars, commits, pull requests and issues" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jayasurya267-13&theme=github_dark" />
   </a>
-  <a href="https://github.com/raxwqx?tab=repositories">
-    <img width="340" alt="raxwqx's most used languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=raxwqx&theme=github_dark" />
+  <a href="https://github.com/Jayasurya267-13?tab=repositories">
+    <img width="340" alt="Jayasurya267-13's most used languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jayasurya267-13&theme=github_dark" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/raxwqx">
-    <img width="495" alt="raxwqx's current and longest GitHub contribution streak" src="https://streak-stats.demolab.com?user=raxwqx&theme=github-dark&hide_border=true" />
+  <a href="https://github.com/Jayasurya267-13">
+    <img width="495" alt="Jayasurya267-13's current and longest GitHub contribution streak" src="https://streak-stats.demolab.com?user=Jayasurya267-13&theme=github-dark&hide_border=true" />
   </a>
 </p>
 
